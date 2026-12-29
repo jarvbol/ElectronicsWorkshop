@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#19181e" />
+    <meta name="description" content="An engineering workshop: personal electronics projects and useful device reference models." />
+    <title>Electronics Workshop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {"imports":{"three":"https://unpkg.com/three@0.170.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.170.0/examples/jsm/","dxf-parser":"https://esm.sh/dxf-parser@1.1.2","occt-import-js":"https://cdn.jsdelivr.net/npm/@sunbox/occt-import-js@0.0.29/dist/occt-import-js.js"}}
+    </script>
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#/" aria-label="Electronics Workshop home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>Electronics<span class="brand-light">Workshop</span></span>
+        </a>
+        <nav class="top-nav" aria-label="Main navigation">
+          <a href="#projects" data-nav="projects">Projects</a>
+          <a href="#reference-models" data-nav="reference-models">Reference models</a>
+        </nav>
+        <a class="github-link" href="https://github.com/jarvbol/ElectronicsWorkshop" target="_blank" rel="noreferrer">Repository <span aria-hidden="true">↗</span></a>
+      </header>
+      <main id="app" tabindex="-1"></main>
+      <footer class="footer"><span>Electronics Workshop</span><span>Designed, built, tested.</span></footer>
+    </div>
+  </body>
+</html>

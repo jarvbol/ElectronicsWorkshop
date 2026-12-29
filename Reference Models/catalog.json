@@ -1,0 +1,11 @@
+[
+  {
+    "slug": "orange-pi-5-rk3588-pcb",
+    "title": "Orange Pi 5 RK3588 PCB",
+    "subtitle": "STEP reference model for board and enclosure fit checks.",
+    "readme": "Reference Models/Orange Pi 5 rk3588/README.md",
+    "models": [
+      { "label": "PCB · STEP", "file": "Reference Models/Orange Pi 5 rk3588/OPi5_pcb.stp" }
+    ]
+  }
+]

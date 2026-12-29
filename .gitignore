@@ -1,0 +1,13 @@
+# macOS and Windows metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# JavaScript tooling (only needed if a build tool is added later)
+node_modules/
+dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
